@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "current_feature": "fastapi-skeleton",
+  "features": [
+    {
+      "id": "fastapi-skeleton",
+      "title": "FastAPI skeleton with one endpoint",
+      "status": "in_progress",
+      "acceptance": [
+        "FastAPI app imports and runs without error",
+        "GET /health returns 200 with JSON status",
+        "One test passes via pytest"
+      ],
+      "implementation": ["./app.py"],
+      "tests": ["./tests/test_health.py"]
+    }
+  ]
+}
