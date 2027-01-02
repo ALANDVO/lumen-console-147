@@ -10,7 +10,7 @@ fastapi-skeleton
 
 ### fastapi-skeleton — FastAPI skeleton with one endpoint
 
-Status: in_progress
+Status: done
 
 Acceptance:
 - FastAPI app imports and runs without error
