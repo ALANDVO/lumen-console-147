@@ -5,14 +5,18 @@
     {
       "id": "fastapi-skeleton",
       "title": "FastAPI skeleton with one endpoint",
-      "status": "in_progress",
+      "status": "done",
       "acceptance": [
         "FastAPI app imports and runs without error",
         "GET /health returns 200 with JSON status",
         "One test passes via pytest"
       ],
-      "implementation": ["./app.py"],
-      "tests": ["./tests/test_health.py"]
+      "implementation": [
+        "./app.py"
+      ],
+      "tests": [
+        "./tests/test_health.py"
+      ]
     }
   ]
 }
